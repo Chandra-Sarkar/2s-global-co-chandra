@@ -1,0 +1,128 @@
+.projectBodyWrapper {
+  width: 100%;
+  padding: 40px 5%;
+  box-sizing: border-box;
+  background: none;
+}
+
+.projectCard {
+  display: grid;
+  grid-template-columns: 40% 1fr;
+  gap: 80px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+  transition: none;
+}
+
+.projectImage {
+  height: auto;
+  object-fit: cover;
+  grid-column: 1;
+}
+
+.projectContent {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 16px;
+}
+
+.fullWidthContent {
+  grid-column: 1 / -1;
+  padding-top: 24px;
+}
+
+.projectTitle {
+  font-size: 40px;
+  font-weight: 900;
+  /* margin-top: 68px; */
+  margin-bottom: 24px;
+  color: #333;
+  line-height: 1.2;
+}
+
+.projectDescription {
+  font-size: 20px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.btn1 {
+  margin-top: 24px;
+}
+
+.btnMd {
+  padding: 1.5rem 3rem;
+  width: 100%;
+}
+
+.detailsLink {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 2rem;
+  color: var(--clr-primary);
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.detailsLink:hover {
+  color: var(--clr-def-2); /* or your hover color */
+}
+
+.ghostButtonLargeNarrow {
+  display: inline-block;
+  padding: 1rem 1.2rem;            /* Taller and chunkier */
+  border: 2px solid var(--clr-def-2);
+  color: var(--clr-def-2);
+  background-color: transparent;
+  border-radius: 8px;
+  font-size: 2rem;               /* Bigger font size */
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease-in-out;
+  width: 130px;                    /* Narrower width */
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.ghostButtonLargeNarrow:hover {
+  background-color: var(--clr-def-2);
+  color: var(--clr-white);
+  transform: translateY(-2px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .projectCard {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .projectImage,
+  .projectContent,
+  .fullWidthContent {
+    grid-column: 1;
+  }
+
+  .projectTitle {
+    font-size: 36px;
+  }
+
+  .projectDescription {
+    font-size: 18px;
+  }
+}

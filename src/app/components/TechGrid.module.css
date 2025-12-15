@@ -1,0 +1,209 @@
+.section {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+.section h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.section h2 span {
+  color: #00B3DB;
+}
+
+.section p {
+  font-size: 16px;
+  color: #777;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  text-align: justify;
+}
+
+.underline {
+  width: 60px;
+  height: 4px;
+  background: #00B3DB;
+  margin: 10px auto 30px;
+  border-radius: 2px;
+}
+
+.techGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+  text-align: left;
+}
+
+/* .techCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 200px;
+} */
+
+/* extra CSS for desining the card  start */
+.techCard {
+  display: flex;
+  flex-direction: column;
+  /* align-items: flex-start; */
+  align-items: center;
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+  /* min-height: 400px; */
+  justify-content: space-between;
+}
+
+.techCard:hover {
+  transform: translateY(-5px);
+}
+
+/* end */
+
+.techCard img {
+  width: 32px;
+  /* height: 32px; */
+  min-height: 60px;
+  margin-bottom: 15px;
+}
+
+.techCard h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  min-height: 45px;
+}
+
+.techCard p {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+  min-height: 180px;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 30px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* .modalContent {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  position: relative;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+} */
+
+.modalContent {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 320px; /* smaller width */
+  position: relative;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+
+.closeButton {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  /* gap: 15px; */
+}
+
+/* .contactForm input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+} */
+
+
+/* .contactForm textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  resize: vertical;
+} */
+
+
+.contactForm input,
+.contactForm textarea {
+  width: 100%;
+  padding: 5px 10px;
+  margin-bottom: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.contactForm textarea {
+  height: 80px; /* smaller than default */
+  resize: vertical;
+}
+
+.submitBtn {
+  padding: 10px;
+  background-color: var(--clr-def);
+  color: white;
+  border: none;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+.submitBtn:hover {
+  background-color: var(--clr-def-2);
+}
+
+.techHeader {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* space between image and text */
+  margin-bottom: 7px;
+}
+
+.techHeader img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  margin: 0; /* remove extra spacing */
+}
+
+.techHeader h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}

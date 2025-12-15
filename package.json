@@ -1,0 +1,32 @@
+{
+  "name": "ustheme-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@fancyapps/fancybox": "^3.5.7",
+    "@fancyapps/ui": "^5.0.36",
+    "axios": "^1.8.4",
+    "bootstrap": "^5.3.6",
+    "imagesloaded": "^5.0.0",
+    "isotope-layout": "^3.0.6",
+    "leaflet": "^1.9.4",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "^19.1.0",
+    "react-multi-carousel": "^2.8.6",
+    "swiper": "^11.2.8",
+    "yet-another-react-lightbox": "^3.23.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "eslint": "^9",
+    "eslint-config-next": "15.3.0"
+  }
+}

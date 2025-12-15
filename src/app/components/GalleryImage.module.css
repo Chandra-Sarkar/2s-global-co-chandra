@@ -1,0 +1,29 @@
+/* app/components/galleryImage.module.css */
+.gallerySection {
+    padding: 20px;
+    margin-bottom: 50px; /* Adjust spacing below the gallery */
+  }
+  
+  .galleryContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px; /* Spacing between images */
+  }
+  
+  .galleryItem {
+    width: 50px; /* Set your desired fixed width for each image container */
+    height: 50px; /* Set your desired fixed height for each image container */
+  }
+  
+  .galleryImage {
+    width: 50px; /* Make the image fill its container width */
+    height: 50px; /* Make the image fill its container height */
+    object-fit: cover; /* Maintain aspect ratio, crops if needed */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .galleryImage:hover {
+    transform: scale(1.05);
+  }

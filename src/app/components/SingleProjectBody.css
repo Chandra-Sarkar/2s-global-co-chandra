@@ -1,0 +1,148 @@
+/*  .project-body-wrapper {
+    width: 100%;
+    padding: 40px 5%;
+    box-sizing: border-box;
+    background: none;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: transparent;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+    transition: none;
+    gap: 80px;
+}
+
+.project-image {
+    width: 40%;       
+    height: auto;
+    object-fit: cover;
+}
+
+.project-content {
+    width: 60%;       
+    padding: 24px 0;  
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 16px;
+}
+
+.project-title {
+    font-size: 48px;      
+    font-weight: 900;     
+    margin-bottom: 24px;
+    color: #333;
+    line-height: 1.2;
+}
+
+
+.project-description {
+    font-size: 20px;  
+    color: #555;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .project-card {
+        flex-direction: column;
+    }
+    .project-image,
+    .project-content {
+        width: 100%;
+    }
+}      */
+
+
+.projectBodyWrapper {
+  width: 100%;
+  padding: 40px 5%;
+  box-sizing: border-box;
+  background: none;
+}
+
+.projectCard {
+  display: grid;
+  grid-template-columns: 40% 1fr;
+  gap: 80px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+  transition: none;
+}
+
+.projectImage {
+  height: auto;
+  object-fit: cover;
+  grid-column: 1;
+}
+
+.projectContent {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 16px;
+  justify-content: center;
+}
+
+.fullWidthContent {
+  grid-column: 1 / -1;
+  padding-top: 24px;
+}
+
+.projectTitle {
+  font-size: 40px;
+  font-weight: 900;
+  /* margin-top: 68px; */
+  margin-bottom: 24px;
+  color: #333;
+  line-height: 1.2;
+}
+
+.projectDescription {
+  font-size: 20px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.btn1 {
+  margin-top: 24px;
+}
+
+.btnMd {
+  padding: 1.5rem 3rem;
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .projectCard {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .projectImage,
+  .projectContent,
+  .fullWidthContent {
+    grid-column: 1;
+  }
+
+  .projectTitle {
+    font-size: 36px;
+  }
+
+  .projectDescription {
+    font-size: 18px;
+  }
+}
